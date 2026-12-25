@@ -9,7 +9,7 @@ description: "Öğrencilerin Sakarya Üniversitesi Yapısal Mekanik ve Eklemeli 
 Eklemeli imalat, kafes yapılar, kompozitler veya çarpışma dayanımı ile ilgilenen bir öğrenciyseniz [Dr. Yalçın'a](../contact/) yazıp kendinizi tanıtabilirsiniz.
 {: .lead}
 
-Mesajınızda şunlara yer vermeniz yararlı olur:
+Yazmadan önce [çalışma ilkelerimizi](../philosophy/) okuyun. Mesajınızda şunlara yer vermeniz yararlı olur:
 
 - programınız, sınıfınız ve beklenen mezuniyet tarihiniz
 - hangi [yayınımızın](../publications/) veya [araştırma konumuzun](../research/) ilginizi çektiği ve nedeni

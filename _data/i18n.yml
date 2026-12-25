@@ -9,7 +9,7 @@ en:
   toggle: "Toggle navigation"
   switch_code: tr
   switch_label: "Türkçe"
-  nav: {research: research, members: members, publications: publications, news: news, gallery: gallery, join: join, contact: contact}
+  nav: {research: research, members: members, publications: publications, philosophy: philosophy, news: news, gallery: gallery, join: join, contact: contact}
   footer_images: "Apart from portraits, images come from the lab's papers; sources and licences are in the"
   footer_gallery: "gallery"
   footer_after: "."
@@ -47,7 +47,7 @@ tr:
   toggle: "Menüyü aç veya kapat"
   switch_code: en
   switch_label: "English"
-  nav: {research: araştırma, members: ekip, publications: yayınlar, news: haberler, gallery: galeri, join: katılım, contact: iletişim}
+  nav: {research: araştırma, members: ekip, publications: yayınlar, philosophy: ilkeler, news: haberler, gallery: galeri, join: katılım, contact: iletişim}
   footer_images: "Portreler dışındaki görseller laboratuvarın makalelerinden alınmıştır. Kaynaklar ve lisanslar için"
   footer_gallery: "galeriye"
   footer_after: " bakabilirsiniz."

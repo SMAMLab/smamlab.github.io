@@ -9,7 +9,7 @@ description: How students can get involved with the Structural Mechanics and Add
 If you are a student interested in additive manufacturing, lattices, composites or crashworthiness, write to [Dr. Yalçın](../contact/) and introduce yourself.
 {: .lead}
 
-It helps to include:
+Before you write, read [how we work](../philosophy/). It helps to include:
 
 - your program, year and expected graduation date
 - which of our [papers](../publications/) or [research topics](../research/) interests you, and why

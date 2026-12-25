@@ -1,6 +1,7 @@
 - {link: "/research/", group: research}
 - {link: "/members/", group: members}
 - {link: "/publications/", group: publications}
+- {link: "/philosophy/", group: philosophy}
 - {link: "/news/", group: news}
 - {link: "/gallery/", group: gallery}
 - {link: "/join/", group: join}
