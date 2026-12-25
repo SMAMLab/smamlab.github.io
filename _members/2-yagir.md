@@ -3,12 +3,12 @@ name: Mehmet Onur Yağır
 order: 2
 role: "Lecturer, PhD"
 image: /static/img/members/yagir.jpg
-image_alt: "Finite element model of an octet unit cell"
+image_alt: "Portrait of Mehmet Onur Yağır"
 email: "mehmetyagir (at) sakarya.edu.tr"
 website: https://mehmetyagir.sakarya.edu.tr
 orcid: 0000-0002-3383-2802
 role_tr: "Öğr. Gör. Dr."
-image_alt_tr: "Oktet birim hücrenin sonlu elemanlar modeli"
+image_alt_tr: "Mehmet Onur Yağır portresi"
 bio_tr: |
   Mehmet Onur Yağır, Sakarya Üniversitesi Makine Mühendisliği Bölümünde öğretim görevlisidir. Yayınları diş implantları ve abutmentların sonlu elemanlar analizi, makine öğrenmesiyle deformasyon tahmini, kalıp tasarımı ve devre kesicilerin yapısal ve manyetik davranışı konularını kapsar.
 ---
