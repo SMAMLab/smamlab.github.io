@@ -5,8 +5,8 @@ description: "Structural Mechanics and Additive Manufacturing Lab at Sakarya Uni
 # Site address. Change these if the repository moves.
 #   username.github.io repository -> url: "https://username.github.io", baseurl: ""
 #   any other repository name      -> url: "https://username.github.io", baseurl: "/repository-name"
-url: "https://abdullahiusmanidris.github.io"
-baseurl: "/SMAM-Lab"
+url: "https://smamlab.github.io"
+baseurl: ""
 
 plugins: [jekyll-sitemap]
 permalink: pretty
