@@ -15,7 +15,7 @@ Telefon: +90 264 295 58 58
 
 ## Mehmet Onur Yağır
 
-Öğr. Gör. Dr.<br>
+Eş yürütücü, Öğr. Gör. Dr.<br>
 E-posta: mehmetyagir (at) sakarya.edu.tr<br>
 Telefon: +90 264 295 71 11
 

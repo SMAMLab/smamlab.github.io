@@ -15,7 +15,7 @@ Phone: +90 264 295 58 58
 
 ## Mehmet Onur Yağır
 
-Lecturer, PhD<br>
+Co-PI and Lecturer<br>
 Email: mehmetyagir (at) sakarya.edu.tr<br>
 Phone: +90 264 295 71 11
 
