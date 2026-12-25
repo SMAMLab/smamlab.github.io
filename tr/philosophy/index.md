@@ -6,6 +6,9 @@ description: "Sakarya Üniversitesi Yapısal Mekanik ve Eklemeli İmalat Laborat
 ---
 # Çalışma ilkelerimiz
 
+**Taslak.** Bu metin Doç. Dr. Muhammet Muaz Yalçın’ın onayını beklemektedir ve değişebilir.
+{: .draft-note role="note"}
+
 Hafif yapıların neden hasara uğradığını anlamak ve bu bilgiyle daha iyilerini tasarlamak istiyoruz. Bu sayfada nasıl çalıştığımızı, öğrencilerden neler beklediğimizi ve öğrencilerin bizden neler bekleyebileceğini anlatıyoruz.
 {: .lead}
 

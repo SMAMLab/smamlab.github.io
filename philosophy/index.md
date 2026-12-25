@@ -6,6 +6,9 @@ description: "How the Structural Mechanics and Additive Manufacturing Lab at Sak
 ---
 # How we work
 
+**Draft.** This text is awaiting approval by Dr. Muhammet Muaz Yalçın and may change.
+{: .draft-note role="note"}
+
 We want to understand why light structures fail, and to use that understanding to design better ones. This page sets out how we go about it, what we expect from students, and what students can expect in return.
 {: .lead}
 
